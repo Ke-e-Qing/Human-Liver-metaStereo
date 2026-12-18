@@ -1,4 +1,4 @@
-Human-Liver-metaStereo
+##Human-Liver-metaStereo
 
 Code for the paired spatial transcriptomic (Stereo-seq) and spatial metabolomic (MALDI-2 mass spectrometry imaging) analysis in:
 
